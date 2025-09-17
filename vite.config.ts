@@ -4,6 +4,8 @@
   import path from 'path';
 
   export default defineConfig({
+    base: "/Zaiqa-e-Nawab/",   // ⚡ yahan apne repo ka naam likho
+
     plugins: [react()],
     resolve: {
       extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
